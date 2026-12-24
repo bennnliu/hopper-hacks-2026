@@ -55,6 +55,13 @@ Ensure python is installed on your machine
     ```bash
     cd backend
     pip install -r requirements.txt
+    ```
+* Create your local settings file. Still inside `backend`, copy the example (on Windows, use `copy` instead of `cp`):
+
+    ```bash
+    cp .env.example .env
+    ```
+* Open `backend/.env` and fill in the values. The comments in the file explain each one. Never commit this file.
 * Run the development server command in your terminal:
 
     ```bash
